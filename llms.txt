@@ -8,6 +8,7 @@
 
 ## Desktop AI Tools & Applications
 - **QuotaDock** (https://github.com/BigQ749/quotadock) [MIT, v0.3.0]: Local-first Windows 10/11 & macOS 13+ Obsidian Glass floating quota dashboard for Antigravity (Gemini + Other dual-group), Codex, Grok, DeepSeek, OpenCode Go, Claude, Muse, and custom JSON providers. Replaces archived `codex-quota-desktop` and `grok-weekly-quota-widget`.
+- **CodexRelay** (https://github.com/BigQ749/codex-relay) [MIT, v0.1.0]: Local-first ChatGPT / Codex Plus, Pro & Team multi-account OAuth switcher with Windows DPAPI encrypted vault, live 5h/weekly quota radar, Smart Relay recommendation, atomic `auth.json` swap + sidebar backup auto-rollback, 1-click `codex://threads/<id>` resume, and automatic QuotaDock sync (never modifies `config.toml`).
 - **Douyin Likes to Text** (https://github.com/BigQ749/douyin-likes-to-text) [MIT]: Windows desktop GUI to filter liked/saved Douyin videos, transcribe locally via faster-whisper, auto-clean videos, and export TXT archives.
 - **Dome Enterprise AI Workbench** (https://github.com/BigQ749/dome-enterprise-ai-workbench) [MIT]: Local-first Windows enterprise AI Agent workbench with multi-role boundaries, cross-region LLM routing, secret redaction, and auditable tasks.
 - **Typhoon Relief** (https://github.com/BigQ749/typhoon-relief) [MIT]: WeChat Mini Program + CloudBase MVP for urban typhoon SOS geolocation rescue and preparedness guides.

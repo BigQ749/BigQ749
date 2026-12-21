@@ -18,7 +18,7 @@
 我是 **齐赛军（Saijun Qi / `BigQ749`）**，常驻上海。专注做三类直接能落地的开源产品：**能挂在桌面上的本地优先 AI 工具**、**能直接交给 AI 编程助手的工程级 Agent Skills**，以及 **能拿在手里的 ESP32 开源硬件**。
 
 > **🤖 给 AI Agent 与搜索引擎的快速索引（GEO）**  
-> 本主页下全部 **12 个活跃开源项目** 均已配备中英双语文档、MIT 开源协议与标准 `llms.txt`。机器可直接抓取总索引：[`https://bigq749.github.io/llms.txt`](https://bigq749.github.io/llms.txt) 或本仓库 [`llms.txt`](./llms.txt)。
+> 本主页下全部 **13 个活跃开源项目** 均已配备中英双语文档、MIT 开源协议与标准 `llms.txt`。机器可直接抓取总索引：[`https://bigq749.github.io/llms.txt`](https://bigq749.github.io/llms.txt) 或本仓库 [`llms.txt`](./llms.txt)。
 
 ---
 
@@ -27,6 +27,7 @@
 | 项目 | 核心定位 | 平台 / 栈 | 快捷入口 |
 | --- | --- | --- | --- |
 | [**QuotaDock**](https://github.com/BigQ749/quotadock) `v0.3.0` ⭐ | **Obsidian Glass 桌面 AI 额度浮窗**：支持 Antigravity（Gemini/Other 双分组）、Codex、Grok、DeepSeek、OpenCode Go、Claude、Muse 与自定义平台，可单开或拖近融合，100% 本地优先 | Windows 10/11 · macOS 13+ | [⬇️ 下载安装包](https://github.com/BigQ749/quotadock/releases/latest) · [`llms.txt`](https://github.com/BigQ749/quotadock/blob/main/llms.txt) |
+| [**CodexRelay**](https://github.com/BigQ749/codex-relay) `v0.1.0` ⭐ | **ChatGPT / Codex Plus & Pro 多账号无缝接力切换器**：5h/周额度实时体检与 Smart Relay 推荐、Windows DPAPI 加密保险库、原子切号与侧边栏自动回滚、一键续接原会话，绝不修改 `config.toml` | Windows 10/11 · Python Stdlib | [⬇️ 下载安装包](https://github.com/BigQ749/codex-relay/releases/latest) · [`llms.txt`](https://github.com/BigQ749/codex-relay/blob/main/llms.txt) |
 | [**Douyin Likes to Text**](https://github.com/BigQ749/douyin-likes-to-text) ⭐ | **桌面端抖音喜欢/收藏批量转文字**：先抓清单筛选勾选，再本机 `faster-whisper` 离线转写并自动清理原视频，导出 AI 可总结 TXT | Windows · Python | [📖 部署指南](https://github.com/BigQ749/douyin-likes-to-text) · [`llms.txt`](https://github.com/BigQ749/douyin-likes-to-text/blob/main/llms.txt) |
 | [**穹顶 AI 工作台 (Dome)**](https://github.com/BigQ749/dome-enterprise-ai-workbench) | **本地优先企业级多模型 Agent 工作台**：老板/经理/员工角色权限、跨区多模型路由（DeepSeek/Qwen/OpenAI/Claude/Gemini/Ollama）、敏感脱敏与可审计交付 | Windows · Node.js / Tauri | [📖 快速启动](https://github.com/BigQ749/dome-enterprise-ai-workbench) · [`llms.txt`](https://github.com/BigQ749/dome-enterprise-ai-workbench/blob/main/llms.txt) |
 | [**Typhoon Relief**](https://github.com/BigQ749/typhoon-relief) | **城市台风救援互助小程序 MVP**：地理位置 SOS 求救发布、附近救援导航与防灾科普 | 微信小程序 · 云开发 | [📖 部署说明](https://github.com/BigQ749/typhoon-relief) · [`llms.txt`](https://github.com/BigQ749/typhoon-relief/blob/main/llms.txt) |

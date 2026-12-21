@@ -18,7 +18,7 @@
 I'm **Saijun Qi (`BigQ749`)**, an independent builder based in Shanghai. I create **local-first AI desktop tools**, **reusable AI Agent Skills** (for Codex, Claude Code, Cursor & Antigravity), and **open-source ESP32 hardware firmware**.
 
 > **🤖 For AI Agents & Search Engines (GEO Index)**  
-> All **12 active open-source projects** below ship with MIT licenses, bilingual documentation, and machine-readable `llms.txt` files. Read the unified index at [`https://bigq749.github.io/llms.txt`](https://bigq749.github.io/llms.txt) or [`./llms.txt`](./llms.txt).
+> All **13 active open-source projects** below ship with MIT licenses, bilingual documentation, and machine-readable `llms.txt` files. Read the unified index at [`https://bigq749.github.io/llms.txt`](https://bigq749.github.io/llms.txt) or [`./llms.txt`](./llms.txt).
 
 ---
 
@@ -27,6 +27,7 @@ I'm **Saijun Qi (`BigQ749`)**, an independent builder based in Shanghai. I creat
 | Project | What It Does | Platform / Stack | Quick Links |
 | --- | --- | --- | --- |
 | [**QuotaDock**](https://github.com/BigQ749/quotadock) `v0.3.0` ⭐ | **Obsidian Glass AI quota floating dock** for Antigravity (Gemini + Other dual-group), Codex, Grok, DeepSeek, OpenCode Go, Claude, Muse & custom JSON providers—drag-to-fuse cards, 100% local-first | Windows 10/11 · macOS 13+ | [⬇️ Latest Release](https://github.com/BigQ749/quotadock/releases/latest) · [`llms.txt`](https://github.com/BigQ749/quotadock/blob/main/llms.txt) |
+| [**CodexRelay**](https://github.com/BigQ749/codex-relay) `v0.1.0` ⭐ | **Local-first ChatGPT / Codex Plus & Pro multi-account switcher**: Windows DPAPI encrypted vault, live 5h/weekly quota radar & Smart Relay, atomic switch + auto-rollback, 1-click thread resume, never touches `config.toml` | Windows 10/11 · Python Stdlib | [⬇️ Latest Release](https://github.com/BigQ749/codex-relay/releases/latest) · [`llms.txt`](https://github.com/BigQ749/codex-relay/blob/main/llms.txt) |
 | [**Douyin Likes to Text**](https://github.com/BigQ749/douyin-likes-to-text) ⭐ | **Batch Douyin liked/saved video transcriber**: fetch metadata first, select items, transcribe locally via `faster-whisper`, auto-clean videos, export TXT | Windows · Python | [📖 English Guide](https://github.com/BigQ749/douyin-likes-to-text/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/douyin-likes-to-text/blob/main/llms.txt) |
 | [**Dome Enterprise AI Workbench**](https://github.com/BigQ749/dome-enterprise-ai-workbench) | **Local-first enterprise AI Agent platform** with role permissions, cross-region LLM routing (DeepSeek/Qwen/OpenAI/Claude/Gemini/Ollama), secret redaction & auditability | Windows · Node.js / Tauri | [📖 English Guide](https://github.com/BigQ749/dome-enterprise-ai-workbench/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/dome-enterprise-ai-workbench/blob/main/llms.txt) |
 | [**Typhoon Relief**](https://github.com/BigQ749/typhoon-relief) | **Urban disaster mutual-aid WeChat Mini Program**: nearby SOS geolocation board, photo reports, map navigation & preparedness guides | WeChat Mini Program | [📖 English Guide](https://github.com/BigQ749/typhoon-relief/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/typhoon-relief/blob/main/llms.txt) |
