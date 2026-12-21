@@ -60,7 +60,7 @@ All skills follow the `SKILL.md` standard—clone into `~/.agents/skills/`, `~/.
 ## 📦 Archived & Compliance Repositories
 
 - **Superseded & Archived:** [`codex-quota-desktop`](https://github.com/BigQ749/codex-quota-desktop) and [`grok-weekly-quota-widget`](https://github.com/BigQ749/grok-weekly-quota-widget) merged into **[`BigQ749/quotadock`](https://github.com/BigQ749/quotadock)**; [`harmony-app-publish-skill`](https://github.com/BigQ749/harmony-app-publish-skill) merged into **[`BigQ749/zuiqiang-harmonyos`](https://github.com/BigQ749/zuiqiang-harmonyos)**.
-- **App Privacy Policy Pages:** Repositories matching `*-privacy` host public GitHub Pages privacy policies for published HarmonyOS apps (tagged `privacy-policy`).
+- **App Privacy Policy Pages:** Privacy policies for published HarmonyOS apps are consolidated under `BigQ749.github.io/<app>-privacy/` so the public repository list stays focused on open-source software.
 
 ---
 

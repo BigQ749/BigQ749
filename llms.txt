@@ -26,4 +26,4 @@
 
 ## Archived & Compliance Repositories
 - Archived: `codex-quota-desktop` & `grok-weekly-quota-widget` -> use `BigQ749/quotadock`; `harmony-app-publish-skill` -> merged into `BigQ749/zuiqiang-harmonyos`; `register` -> archived fork.
-- Compliance pages: `*-privacy` repositories host public GitHub Pages privacy policies for published HarmonyOS apps.
+- Compliance pages: Privacy policies for published HarmonyOS apps are consolidated under `https://bigq749.github.io/<app>-privacy/`.

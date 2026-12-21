@@ -60,7 +60,7 @@
 ## 📦 归档与合规托管说明
 
 - **已整合归档（不再单独维护）**：[`codex-quota-desktop`](https://github.com/BigQ749/codex-quota-desktop) 与 [`grok-weekly-quota-widget`](https://github.com/BigQ749/grok-weekly-quota-widget) 已合并至 **[`QuotaDock`](https://github.com/BigQ749/quotadock)**；[`harmony-app-publish-skill`](https://github.com/BigQ749/harmony-app-publish-skill) 已 100% 合并至 **[`zuiqiang-harmonyos`](https://github.com/BigQ749/zuiqiang-harmonyos)**。
-- **应用商店隐私政策托管页**：账号下以 `*-privacy` 结尾的仓库为已上架 HarmonyOS 应用的 GitHub Pages 隐私政策静态页（均带 `privacy-policy` 标签），用于满足商店审核合规。
+- **应用商店隐私政策统一托管**：所有已上架 HarmonyOS 应用的隐私政策与用户协议均已统一收口托管于 `BigQ749.github.io/<app>-privacy/`，不再单独占用公开仓库列表。
 
 ---
 
