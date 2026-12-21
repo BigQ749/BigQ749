@@ -18,7 +18,7 @@
 我是 **齐赛军（Saijun Qi / `BigQ749`）**，常驻上海。专注做三类直接能落地的开源产品：**能挂在桌面上的本地优先 AI 工具**、**能直接交给 AI 编程助手的工程级 Agent Skills**，以及 **能拿在手里的 ESP32 开源硬件**。
 
 > **🤖 给 AI Agent 与搜索引擎的快速索引（GEO）**  
-> 本主页下全部 **14 个活跃开源项目** 均已配备中英双语文档、MIT 开源协议与标准 `llms.txt`。机器可直接抓取总索引：[`https://bigq749.github.io/llms.txt`](https://bigq749.github.io/llms.txt) 或本仓库 [`llms.txt`](./llms.txt)。
+> 本主页下全部 **12 个活跃开源项目** 均已配备中英双语文档、MIT 开源协议与标准 `llms.txt`。机器可直接抓取总索引：[`https://bigq749.github.io/llms.txt`](https://bigq749.github.io/llms.txt) 或本仓库 [`llms.txt`](./llms.txt)。
 
 ---
 
@@ -40,8 +40,7 @@
 | Skill 仓库 | 解决什么问题 | 一键安装 / 入口 |
 | --- | --- | --- |
 | [**douyin-video-analyzer-skill**](https://github.com/BigQ749/douyin-video-analyzer-skill) 🔥 | 抖音/TikTok 分享链接一键提取完整文字稿 + AI 结构化总结（Playwright 免费抓流 + GPU Whisper，无需付费解析 API） | [`SKILL.md`](https://github.com/BigQ749/douyin-video-analyzer-skill/blob/main/SKILL.md) · [`llms.txt`](https://github.com/BigQ749/douyin-video-analyzer-skill/blob/main/llms.txt) |
-| [**zuiqiang-harmonyos**](https://github.com/BigQ749/zuiqiang-harmonyos) | **最强鸿蒙开发全家桶**：HarmonyOS NEXT 单机 App UI 开发、HAP/APP 签名、9:16 商店截图、AGC 上架与社交宣传图册 | [`SKILL.md`](https://github.com/BigQ749/zuiqiang-harmonyos/blob/main/SKILL.md) · [`llms.txt`](https://github.com/BigQ749/zuiqiang-harmonyos/blob/main/llms.txt) |
-| [**harmony-app-publish-skill**](https://github.com/BigQ749/harmony-app-publish-skill) | **鸿蒙应用上架专项作业单**：网页壳、包名、发布证书、隐私标签、992 错误码排查与华为 AGC 提审红线 | [`SKILL.md`](https://github.com/BigQ749/harmony-app-publish-skill/blob/main/SKILL.md) · [`llms.txt`](https://github.com/BigQ749/harmony-app-publish-skill/blob/main/llms.txt) |
+| [**zuiqiang-harmonyos**](https://github.com/BigQ749/zuiqiang-harmonyos) | **最强鸿蒙开发全家桶（已合并 `harmony-app-publish-skill`）**：HarmonyOS NEXT 单机 App UI 开发、HAP/APP 签名、9:16 商店截图、992 错误码排查、AGC 上架与社交宣传图册 | [`SKILL.md`](https://github.com/BigQ749/zuiqiang-harmonyos/blob/main/SKILL.md) · [`llms.txt`](https://github.com/BigQ749/zuiqiang-harmonyos/blob/main/llms.txt) |
 | [**zuiqiang-android-app-publish**](https://github.com/BigQ749/zuiqiang-android-app-publish) | **最强安卓 APP 上架 Skill**：H5/WebView 同步安卓 APK 必过清单、隐私弹窗与华为 AGC 安卓通道草稿核对 | [`SKILL.md`](https://github.com/BigQ749/zuiqiang-android-app-publish/blob/main/SKILL.md) · [`llms.txt`](https://github.com/BigQ749/zuiqiang-android-app-publish/blob/main/llms.txt) |
 | [**ui-resource-library**](https://github.com/BigQ749/ui-resource-library) | **精选 UI 设计资源库 Skill**：聚合 547 个去重高质量组件、动效、设计系统、模板与图标（含 `resources.json`） | [`SKILL.md`](https://github.com/BigQ749/ui-resource-library/blob/main/SKILL.md) · [`llms.txt`](https://github.com/BigQ749/ui-resource-library/blob/main/llms.txt) |
 | [**product-promo-skill**](https://github.com/BigQ749/product-promo-skill) | **产品宣传片 Skill**：真实 UI + 节拍网格 + 分镜/风格帧双确认点 + 双轮评审，代码原生出片 | [`SKILL.md`](https://github.com/BigQ749/product-promo-skill/blob/main/SKILL.md) · [`llms.txt`](https://github.com/BigQ749/product-promo-skill/blob/main/llms.txt) |
@@ -60,7 +59,7 @@
 
 ## 📦 归档与合规托管说明
 
-- **已整合归档（不再单独维护）**：[`codex-quota-desktop`](https://github.com/BigQ749/codex-quota-desktop) 与 [`grok-weekly-quota-widget`](https://github.com/BigQ749/grok-weekly-quota-widget) 已全部合并升级至 **[`QuotaDock`](https://github.com/BigQ749/quotadock)**。
+- **已整合归档（不再单独维护）**：[`codex-quota-desktop`](https://github.com/BigQ749/codex-quota-desktop) 与 [`grok-weekly-quota-widget`](https://github.com/BigQ749/grok-weekly-quota-widget) 已合并至 **[`QuotaDock`](https://github.com/BigQ749/quotadock)**；[`harmony-app-publish-skill`](https://github.com/BigQ749/harmony-app-publish-skill) 已 100% 合并至 **[`zuiqiang-harmonyos`](https://github.com/BigQ749/zuiqiang-harmonyos)**。
 - **应用商店隐私政策托管页**：账号下以 `*-privacy` 结尾的仓库为已上架 HarmonyOS 应用的 GitHub Pages 隐私政策静态页（均带 `privacy-policy` 标签），用于满足商店审核合规。
 
 ---

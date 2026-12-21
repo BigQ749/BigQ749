@@ -14,8 +14,7 @@
 
 ## AI Agent Skills (Codex / Claude Code / Cursor / Antigravity)
 - **Douyin Video Analyzer Skill** (https://github.com/BigQ749/douyin-video-analyzer-skill) [MIT]: Extract full transcripts & AI summaries from Douyin/TikTok share links via local Playwright + ffmpeg + GPU faster-whisper (zero paid APIs).
-- **Zuiqiang HarmonyOS** (https://github.com/BigQ749/zuiqiang-harmonyos) [MIT]: End-to-end HarmonyOS NEXT standalone app development, release signing, 9:16 screenshots, AGC publishing, and social promo decks.
-- **Harmony App Publish Skill** (https://github.com/BigQ749/harmony-app-publish-skill) [MIT]: Focused Huawei HarmonyOS NEXT AppGallery publishing runbook (WebView shell, signing, privacy labels, error 992).
+- **Zuiqiang HarmonyOS** (https://github.com/BigQ749/zuiqiang-harmonyos) [MIT]: End-to-end HarmonyOS NEXT standalone app development, release signing (HAP/APP), 9:16 screenshots, error `992` troubleshooting, AGC publishing (fully merges archived `harmony-app-publish-skill`), and social promo decks.
 - **Zuiqiang Android App Publish** (https://github.com/BigQ749/zuiqiang-android-app-publish) [MIT]: Android APK & H5/WebView publishing checklist and Huawei AGC Android channel draft verification workflow.
 - **UI Resource Library** (https://github.com/BigQ749/ui-resource-library) [MIT]: Curated Agent Skill indexing ~547 deduplicated UI/design-engineering resources (`SKILL.md` + `catalog.md` + `resources.json`).
 - **Product Promo Skill** (https://github.com/BigQ749/product-promo-skill) [MIT]: Code-native SaaS/app launch video production workflow (real UI + beat grid + dual checkpoints + 2-round QA).
@@ -26,5 +25,5 @@
 - **TRAE K2 Remote** (https://github.com/BigQ749/trae-k2-remote) [MIT]: ESP32-C3 BLE HID firmware turning the FoloToy TRAE AI Passport badge into a wireless voice-dictation (`Right Ctrl`) & PowerPoint remote with `AGENTS.md` from-zero runbook.
 
 ## Archived & Compliance Repositories
-- Archived (use `BigQ749/quotadock` instead): `codex-quota-desktop`, `grok-weekly-quota-widget`, `register`.
+- Archived: `codex-quota-desktop` & `grok-weekly-quota-widget` -> use `BigQ749/quotadock`; `harmony-app-publish-skill` -> merged into `BigQ749/zuiqiang-harmonyos`; `register` -> archived fork.
 - Compliance pages: `*-privacy` repositories host public GitHub Pages privacy policies for published HarmonyOS apps.

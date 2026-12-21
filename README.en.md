@@ -18,7 +18,7 @@
 I'm **Saijun Qi (`BigQ749`)**, an independent builder based in Shanghai. I create **local-first AI desktop tools**, **reusable AI Agent Skills** (for Codex, Claude Code, Cursor & Antigravity), and **open-source ESP32 hardware firmware**.
 
 > **🤖 For AI Agents & Search Engines (GEO Index)**  
-> All **14 active open-source projects** below ship with MIT licenses, bilingual documentation, and machine-readable `llms.txt` files. Read the unified index at [`https://bigq749.github.io/llms.txt`](https://bigq749.github.io/llms.txt) or [`./llms.txt`](./llms.txt).
+> All **12 active open-source projects** below ship with MIT licenses, bilingual documentation, and machine-readable `llms.txt` files. Read the unified index at [`https://bigq749.github.io/llms.txt`](https://bigq749.github.io/llms.txt) or [`./llms.txt`](./llms.txt).
 
 ---
 
@@ -40,8 +40,7 @@ All skills follow the `SKILL.md` standard—clone into `~/.agents/skills/`, `~/.
 | Skill Repository | Purpose | Entry & GEO |
 | --- | --- | --- |
 | [**douyin-video-analyzer-skill**](https://github.com/BigQ749/douyin-video-analyzer-skill) 🔥 | Extract full transcripts & structured summaries from Douyin/TikTok links via local Playwright + GPU Whisper (zero paid APIs) | [`README.en.md`](https://github.com/BigQ749/douyin-video-analyzer-skill/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/douyin-video-analyzer-skill/blob/main/llms.txt) |
-| [**zuiqiang-harmonyos**](https://github.com/BigQ749/zuiqiang-harmonyos) | End-to-end HarmonyOS NEXT standalone app builder, release signer, 9:16 store screenshotter, AGC publisher & promo deck workflow | [`README.en.md`](https://github.com/BigQ749/zuiqiang-harmonyos/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/zuiqiang-harmonyos/blob/main/llms.txt) |
-| [**harmony-app-publish-skill**](https://github.com/BigQ749/harmony-app-publish-skill) | Focused Huawei HarmonyOS NEXT AppGallery publishing runbook: WebView shell, signing, privacy tables & error code `992` fixes | [`README.en.md`](https://github.com/BigQ749/harmony-app-publish-skill/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/harmony-app-publish-skill/blob/main/llms.txt) |
+| [**zuiqiang-harmonyos**](https://github.com/BigQ749/zuiqiang-harmonyos) | All-in-one HarmonyOS NEXT app builder, release signer, 9:16 store screenshotter, AGC publisher (merges `harmony-app-publish-skill`) & promo deck workflow | [`README.en.md`](https://github.com/BigQ749/zuiqiang-harmonyos/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/zuiqiang-harmonyos/blob/main/llms.txt) |
 | [**zuiqiang-android-app-publish**](https://github.com/BigQ749/zuiqiang-android-app-publish) | Android APK / H5 WebView store publishing checklist & Huawei AGC Android channel draft verification workflow | [`README.en.md`](https://github.com/BigQ749/zuiqiang-android-app-publish/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/zuiqiang-android-app-publish/blob/main/llms.txt) |
 | [**ui-resource-library**](https://github.com/BigQ749/ui-resource-library) | Curated UI & design-engineering catalog indexing **547 deduplicated** component, motion, icon, template & design-system tools (`resources.json`) | [`SKILL.md`](https://github.com/BigQ749/ui-resource-library/blob/main/SKILL.md) · [`llms.txt`](https://github.com/BigQ749/ui-resource-library/blob/main/llms.txt) |
 | [**product-promo-skill**](https://github.com/BigQ749/product-promo-skill) | Code-native SaaS & app launch video workflow using real UI captures, beat-grid pacing, dual checkpoints & 2-round QA | [`README.en.md`](https://github.com/BigQ749/product-promo-skill/blob/main/README.en.md) · [`llms.txt`](https://github.com/BigQ749/product-promo-skill/blob/main/llms.txt) |
@@ -60,7 +59,7 @@ All skills follow the `SKILL.md` standard—clone into `~/.agents/skills/`, `~/.
 
 ## 📦 Archived & Compliance Repositories
 
-- **Superseded by QuotaDock (Archived):** [`codex-quota-desktop`](https://github.com/BigQ749/codex-quota-desktop) and [`grok-weekly-quota-widget`](https://github.com/BigQ749/grok-weekly-quota-widget) are archived; please use **[`BigQ749/quotadock`](https://github.com/BigQ749/quotadock)**.
+- **Superseded & Archived:** [`codex-quota-desktop`](https://github.com/BigQ749/codex-quota-desktop) and [`grok-weekly-quota-widget`](https://github.com/BigQ749/grok-weekly-quota-widget) merged into **[`BigQ749/quotadock`](https://github.com/BigQ749/quotadock)**; [`harmony-app-publish-skill`](https://github.com/BigQ749/harmony-app-publish-skill) merged into **[`BigQ749/zuiqiang-harmonyos`](https://github.com/BigQ749/zuiqiang-harmonyos)**.
 - **App Privacy Policy Pages:** Repositories matching `*-privacy` host public GitHub Pages privacy policies for published HarmonyOS apps (tagged `privacy-policy`).
 
 ---
