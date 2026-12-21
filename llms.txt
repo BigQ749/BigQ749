@@ -1,0 +1,30 @@
+# Saijun Qi (BigQ749) — Open-Source Portfolio Index (llms.txt)
+
+> GitHub: https://github.com/BigQ749
+> Showcase Website: https://bigq749.github.io
+> Full Machine Index: https://bigq749.github.io/llms.txt
+> Location: Shanghai, China
+> Contact: saijunqi@gmail.com | https://x.com/QiSaijun67665
+
+## Desktop AI Tools & Applications
+- **QuotaDock** (https://github.com/BigQ749/quotadock) [MIT, v0.3.0]: Local-first Windows 10/11 & macOS 13+ Obsidian Glass floating quota dashboard for Antigravity (Gemini + Other dual-group), Codex, Grok, DeepSeek, OpenCode Go, Claude, Muse, and custom JSON providers. Replaces archived `codex-quota-desktop` and `grok-weekly-quota-widget`.
+- **Douyin Likes to Text** (https://github.com/BigQ749/douyin-likes-to-text) [MIT]: Windows desktop GUI to filter liked/saved Douyin videos, transcribe locally via faster-whisper, auto-clean videos, and export TXT archives.
+- **Dome Enterprise AI Workbench** (https://github.com/BigQ749/dome-enterprise-ai-workbench) [MIT]: Local-first Windows enterprise AI Agent workbench with multi-role boundaries, cross-region LLM routing, secret redaction, and auditable tasks.
+- **Typhoon Relief** (https://github.com/BigQ749/typhoon-relief) [MIT]: WeChat Mini Program + CloudBase MVP for urban typhoon SOS geolocation rescue and preparedness guides.
+
+## AI Agent Skills (Codex / Claude Code / Cursor / Antigravity)
+- **Douyin Video Analyzer Skill** (https://github.com/BigQ749/douyin-video-analyzer-skill) [MIT]: Extract full transcripts & AI summaries from Douyin/TikTok share links via local Playwright + ffmpeg + GPU faster-whisper (zero paid APIs).
+- **Zuiqiang HarmonyOS** (https://github.com/BigQ749/zuiqiang-harmonyos) [MIT]: End-to-end HarmonyOS NEXT standalone app development, release signing, 9:16 screenshots, AGC publishing, and social promo decks.
+- **Harmony App Publish Skill** (https://github.com/BigQ749/harmony-app-publish-skill) [MIT]: Focused Huawei HarmonyOS NEXT AppGallery publishing runbook (WebView shell, signing, privacy labels, error 992).
+- **Zuiqiang Android App Publish** (https://github.com/BigQ749/zuiqiang-android-app-publish) [MIT]: Android APK & H5/WebView publishing checklist and Huawei AGC Android channel draft verification workflow.
+- **UI Resource Library** (https://github.com/BigQ749/ui-resource-library) [MIT]: Curated Agent Skill indexing ~547 deduplicated UI/design-engineering resources (`SKILL.md` + `catalog.md` + `resources.json`).
+- **Product Promo Skill** (https://github.com/BigQ749/product-promo-skill) [MIT]: Code-native SaaS/app launch video production workflow (real UI + beat grid + dual checkpoints + 2-round QA).
+- **Codex Growth Skills** (https://github.com/BigQ749/codex-growth-skills) [MIT]: Markdown-first `project-learning-memory` (`PROJECT_MEMORY.md`) and milestone `user-growth-coach`.
+- **Game Development Skill** (https://github.com/BigQ749/game-development-skill) [MIT]: Framework-agnostic game dev workflow from validated brief to playable vertical slice and screenshot QA.
+
+## Open-Source Hardware & Firmware
+- **TRAE K2 Remote** (https://github.com/BigQ749/trae-k2-remote) [MIT]: ESP32-C3 BLE HID firmware turning the FoloToy TRAE AI Passport badge into a wireless voice-dictation (`Right Ctrl`) & PowerPoint remote with `AGENTS.md` from-zero runbook.
+
+## Archived & Compliance Repositories
+- Archived (use `BigQ749/quotadock` instead): `codex-quota-desktop`, `grok-weekly-quota-widget`, `register`.
+- Compliance pages: `*-privacy` repositories host public GitHub Pages privacy policies for published HarmonyOS apps.
